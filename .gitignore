@@ -1,0 +1,44 @@
+# 🔹 Python virtual environment
+venv/
+env/
+ENV/
+
+# 🔹 Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 🔹 Environment variables
+.env
+
+# 🔹 Large ML model files
+*.h5
+*.pkl
+*.pt
+*.pth
+
+# 🔹 Dataset folders (VERY IMPORTANT)
+backend/data/
+backend/data/HAM10000/
+backend/data/skin_disease/
+
+# 🔹 Uploads (user-generated content)
+backend/uploads/
+
+# 🔹 Logs
+*.log
+
+# 🔹 OS files
+.DS_Store
+Thumbs.db
+
+# 🔹 VS Code settings (optional)
+.vscode/
+
+# 🔹 Node modules (if added later)
+node_modules/
+
+# 🔹 Build / temp files
+dist/
+build/
